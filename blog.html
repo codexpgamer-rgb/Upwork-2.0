@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marketing insights, business tips, and growth strategies">
+    <title>Blog - APEX Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .blog-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            transition: all 0.3s ease;
+        }
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .blog-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+        .blog-content {
+            padding: 1.5rem;
+        }
+        .blog-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin-bottom: 1rem;
+        }
+        .blog-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .blog-excerpt {
+            color: #6b7280;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">APEX<span>Solutions</span></a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="coaching.html">Coaching</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="book-call.html" class="btn-nav">Book a Call</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section style="padding: 5rem 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">APEX Blog</h1>
+            <p style="font-size: 1.2rem; opacity: 0.95;">Marketing insights, business tips, and growth strategies</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="services-grid">
+                <div class="blog-card">
+                    <div class="blog-image">📊</div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 Nov 20, 2025</span>
+                            <span>👤 Sarah Johnson</span>
+                        </div>
+                        <h3 class="blog-title">10 Proven Strategies to Scale Your Business to 7 Figures</h3>
+                        <p class="blog-excerpt">Discover the exact strategies we use to help businesses break through revenue plateaus and achieve sustainable growth. Learn about systems, processes, and mindset shifts that make all the difference.</p>
+                        <a href="blog-article.html" class="link-arrow">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">🎯</div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 Nov 18, 2025</span>
+                            <span>👤 Michael Chen</span>
+                        </div>
+                        <h3 class="blog-title">The Ultimate Guide to Building High-Converting Sales Funnels</h3>
+                        <p class="blog-excerpt">Sales funnels are the backbone of modern marketing. In this comprehensive guide, we break down every element of a successful funnel and show you how to implement them in your business.</p>
+                        <a href="blog-article.html" class="link-arrow">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">💡</div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 Nov 15, 2025</span>
+                            <span>👤 Jennifer Davis</span>
+                        </div>
+                        <h3 class="blog-title">Email Marketing Automation: How to Nurture Leads on Autopilot</h3>
+                        <p class="blog-excerpt">Email marketing remains one of the highest ROI channels. Learn how to set up automated sequences that nurture leads, build relationships, and drive sales while you sleep.</p>
+                        <a href="blog-article.html" class="link-arrow">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">🚀</div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 Nov 12, 2025</span>
+                            <span>👤 David Rodriguez</span>
+                        </div>
+                        <h3 class="blog-title">Social Media Marketing in 2025: What's Working Now</h3>
+                        <p class="blog-excerpt">The social media landscape is constantly evolving. Stay ahead of the curve with these cutting-edge strategies that are delivering results for businesses right now.</p>
+                        <a href="blog-article.html" class="link-arrow">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">📈</div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 Nov 10, 2025</span>
+                            <span>👤 Emily Parker</span>
+                        </div>
+                        <h3 class="blog-title">From Startup to Scale-up: Lessons from 100+ Client Success Stories</h3>
+                        <p class="blog-excerpt">After working with hundreds of businesses, we've identified common patterns in success. Here are the key lessons we've learned that can transform your business trajectory.</p>
+                        <a href="blog-article.html" class="link-arrow">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">APEX<span>Solutions</span></div>
+                    <p>Empowering businesses to reach their full potential through strategic marketing and consulting.</p>
+                    <div class="social-links">
+                        <a href="#">📘</a><a href="#">🐦</a><a href="#">💼</a><a href="#">📷</a><a href="#">📺</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Marketing Strategy</a></li>
+                        <li><a href="services.html">Lead Generation</a></li>
+                        <li><a href="services.html">Business Consulting</a></li>
+                        <li><a href="coaching.html">1:1 Coaching</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>📧 hello@apexsolutions.com</li>
+                        <li>📞 (555) 123-4567</li>
+                        <li>📍 123 Business Ave, Suite 100<br>New York, NY 10001</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="refund.html">Refund Policy</a>
+                </div>
+                <p>&copy; 2025 APEX Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
